@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
-<title>PLANET · 马桶星球</title>
+<title>PLANET · w'm星球</title>
 <style>
   * { box-sizing: border-box; }
   html, body { margin: 0; height: 100%; background: #150c22; overflow: hidden; }
@@ -1474,8 +1474,9 @@ async function dbDelete(id) {
 /* ---------- 音乐播放器 ---------- */
 // ↓ 想固定曲目：在这里加 { title: '作品名', src: 'music/01.mp3' }（文件放在 html 同级的 music 文件夹）
 const TRACKS = [
-  { title: '2024-8-30-3', src: 'music/2024-8-30-3.mp3' },
-  { title: '2026-10-4-2', src: 'music/2026-10-4-2.mp3' },
+  { title: '2026-10-4-2', src: '/planet/music/2026-9-4-2.mp3' },
+  { title: '2024-8-30-3', src: '/planet/music/2024-8-30-3.mp3' },
+  { title: '2026-10-4-2', src: '/planet/music/2026-10-27-2.mp3' },
 ];
 const playlist = TRACKS.slice();
 let current = -1;
